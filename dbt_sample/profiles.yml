@@ -1,0 +1,7 @@
+data_engineering_sample:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('PROJECT_ROOT', '.') }}/db/warehouse.duckdb"
+      threads: 4
